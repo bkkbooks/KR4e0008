@@ -214,6 +214,7 @@ markers:
   - {type: line-break, offset: 565, content: '', id: KR4e0008_WYG_006-3a07}
   - {type: indent, offset: 565, content: 　　　, id: KR4e0008_krp_006-bkkind17}
   - {type: punctuation, offset: 574, content: (, id: KR4e0008_krp_006-bkkpn1}
+  - {type: voice, offset: 574, length: 14, name: note, id: n1}
   - {type: punctuation, offset: 581, content: /, id: KR4e0008_krp_006-bkkpn2}
   - {type: punctuation, offset: 588, content: ), id: KR4e0008_krp_006-bkkpn3}
   - {type: 'kr:newline', offset: 588, content: '
@@ -358,6 +359,7 @@ markers:
   - {type: line-break, offset: 1014, content: '', id: KR4e0008_WYG_006-5a01}
   - {type: indent, offset: 1014, content: 　　　, id: KR4e0008_krp_006-bkkind22}
   - {type: punctuation, offset: 1020, content: (, id: KR4e0008_krp_006-bkkpn4}
+  - {type: voice, offset: 1020, length: 7, name: note, id: n2}
   - {type: punctuation, offset: 1024, content: /, id: KR4e0008_krp_006-bkkpn5}
   - {type: substitution, offset: 1025, original: 寜, replacement: 寧, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19886}}
   - {type: punctuation, offset: 1027, content: ), id: KR4e0008_krp_006-bkkpn6}
@@ -406,6 +408,7 @@ markers:
   - {type: indent, offset: 1141, content: 　　　, id: KR4e0008_krp_006-bkkind24}
   - {type: substitution, offset: 1144, original: 彦, replacement: 彥, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20772}}
   - {type: punctuation, offset: 1152, content: (, id: KR4e0008_krp_006-bkkpn7}
+  - {type: voice, offset: 1152, length: 8, name: note, id: n3}
   - {type: punctuation, offset: 1156, content: /, id: KR4e0008_krp_006-bkkpn8}
   - {type: punctuation, offset: 1160, content: ), id: KR4e0008_krp_006-bkkpn9}
   - {type: 'kr:newline', offset: 1160, content: '
@@ -965,4 +968,4 @@ markers:
 
       ', id: KR4e0008_krp_006-bkkkrnewl197}
   back: []
-hash: sha256:5e29677257b3aa742f6f77c81ecb137bd306a695814f3b931cdf5ee4d55ec964
+hash: sha256:383de1ca3dd2cf554bb425fba24ceec135e73411b5f53ee5ccaf37e4eac7d09d
